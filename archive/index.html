@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <title>科技新闻归档</title>
+  <style>
+    body { font-family: system-ui, sans-serif; margin: 40px; background: #f5f5f5; }
+    .container { max-width: 1000px; margin: 0 auto; background: white; padding: 30px; border-radius: 12px; box-shadow: 0 2px 12px rgba(0,0,0,0.1); }
+    h1 { color: #1a1a1a; margin-bottom: 10px; }
+    .stats { display: flex; gap: 40px; margin: 20px 0; }
+    .stat { text-align: center; }
+    .stat-num { font-size: 2rem; font-weight: bold; color: #007AFF; }
+    table { width: 100%; border-collapse: collapse; margin-top: 20px; }
+    th, td { padding: 12px; text-align: left; border-bottom: 1px solid #eee; }
+    th { background: #007AFF; color: white; }
+    tr:hover { background: #f9f9f9; }
+    .badge { padding: 4px 10px; border-radius: 12px; font-size: 0.85rem; }
+    .today { background: #34C759; color: white; }
+    .history { background: #E5E5EA; color: #333; }
+    a { color: #007AFF; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>📰 科技新闻归档</h1>
+    <p class="subtitle">每日科技资讯系统化存档 · OpenClaw</p>
+    <div class="stats">
+      <div class="stat"><div class="stat-num">1</div><div>归档天数</div></div>
+      <div class="stat"><div class="stat-num">1</div><div>新闻总数</div></div>
+    </div>
+    <table>
+      <thead><tr><th>日期</th><th>星期</th><th>数量</th><th>文件</th><th>查看</th></tr></thead>
+      <tbody><tr>
+      <td>2026-03-08</td>
+      <td>星期日</td>
+      <td><span class="badge today">1条</span></td>
+      <td><code>./2026/03/2026-03-08.md</code></td>
+      <td><a href="./2026/03/2026-03-08.md" target="_blank">打开</a></td>
+    </tr></tbody></table></div></body></html>

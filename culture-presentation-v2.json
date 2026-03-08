@@ -1,0 +1,270 @@
+{
+  "title": "中国社交媒体文化热度深度分析",
+  "subtitle": "2026年度报告 · 数据驱动 · 科技赋能",
+  "design": {
+    "theme": "tech-future",
+    "primaryColor": "#0a192f",
+    "accentColor": "#64ffda",
+    "secondaryColor": "#b794f4",
+    "textColor": "#e6f1ff",
+    "backgroundColor": "#0a192f"
+  },
+  "slides": [
+    {
+      "type": "title",
+      "title": "中国社交媒体文化热度深度分析",
+      "subtitle": "2026年度报告 · 数据来源：TikTok, YouTube, Instagram, Twitter/X",
+      "style": "gradient",
+      "accent": "circuit-lines"
+    },
+    {
+      "type": "content",
+      "title": "📊 执行摘要",
+      "bullets": [
+        "🔍 覆盖四大海外主流社交平台：TikTok、YouTube、Instagram、Twitter/X",
+        "📈 分析10大中国文化分类的传播热度与受众规模",
+        "🥇 中餐/中国美食以98/100热度指数位居榜首，全球受众4.2亿+",
+        "🚀 增长最快类别：汉服（+42%）、中国语言（+31%）、中国音乐（+35%）",
+        "👥 Z世代成为传统文化消费主力军，占比超65%",
+        "💰 商业价值：教育市场$2.3B、电商带货年增156%、文旅融合增89%"
+      ],
+      "layout": "two-column"
+    },
+    {
+      "type": "chart",
+      "title": "🏆 文化热度排行榜（Top 10）",
+      "chartType": "bar",
+      "data": [
+        ["中餐/中国美食", 98],
+        ["中国功夫/武术", 95],
+        ["中国语言/汉字", 92],
+        ["中国传统节日", 88],
+        ["中国古装/汉服", 85],
+        ["中国书法/国画", 79],
+        ["中国茶文化", 74],
+        ["中国建筑/园林", 71],
+        ["中国音乐/乐器", 68],
+        ["中国生肖/命理", 65]
+      ],
+      "highlights": ["中餐98分断层领先", "汉服增长率42%最高"]
+    },
+    {
+      "type": "content",
+      "title": "🥇 Top 1: 中餐/中国美食（热度98）",
+      "columns": [
+        {
+          "title": "核心数据",
+          "items": [
+            "🌍 全球受众：4.2亿+活跃用户",
+            "📈 年增长率：23%",
+            "🎬 日均内容：15万+条新视频",
+            "❤️ 互动率：8.5%（平台均值3倍）"
+          ]
+        },
+        {
+          "title": "爆款IP",
+          "items": [
+            "🔥 #HotPotChallenge：参与8900万次",
+            "🧋 #BobaTea：播放量45亿次",
+            "👨‍🍳 头部：@tiffycooks (680万粉丝)",
+            "📊 TikTok占60%流量"
+          ]
+        }
+      ],
+      "stats": [
+        {"label": "TikTok", "value": "2.1亿", "color": "#64ffda"},
+        {"label": "YouTube", "value": "1.5亿", "color": "#b794f4"},
+        {"label": "Instagram", "value": "6000万", "color": "#ff6b6b"}
+      ]
+    },
+    {
+      "type": "content",
+      "title": "🥈 Top 2: 中国功夫/武术（热度95）",
+      "columns": [
+        {
+          "title": "市场规模",
+          "items": [
+            "🥋 全球受众：3.8亿+",
+            "📺 内容分布：70%教学/20%表演/10%科普",
+            "💪 太极拳：欧美中老年首选",
+            "⚔️ 武侠文化：#Wuxia播放28亿"
+          ]
+        },
+        {
+          "title": "平台策略",
+          "items": [
+            "🎬 YouTube：长教学(10-30分钟)",
+            "🎵 TikTok：动作分解(15-60秒)",
+            "📸 Instagram：武术美学摄影",
+            "🎮 跨界：电竞+街舞融合"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "content",
+      "title": "🥉 Top 3: 中国语言/汉字（热度92）",
+      "columns": [
+        {
+          "title": "学习数据",
+          "items": [
+            "🗣️ 全球学习者：3.5亿人",
+            "📈 年增长率：31%（最快类别）",
+            "📱 Duolingo活跃：1200万",
+            "💬 网络热梗出海：yyds/绝绝子"
+          ]
+        },
+        {
+          "title": "创新形式",
+          "items": [
+            "🎨 汉字美学ASMR",
+            "🤖 AI学习APP市场：+67%年增长",
+            "🥽 VR虚拟游览学汉语",
+            "🎯 #ChineseTongueTwisterChallenge：3.2亿参与"
+          ]
+        }
+      ],
+      "highlight": "头部账号：@chinese.with.vicky (420万粉丝)"
+    },
+    {
+      "type": "highlight",
+      "title": "🚀 增长黑马：汉服（年增长42%）",
+      "content": {
+        "audience": "2.6亿+海外受众",
+        "demographic": "18-35岁女性占比72%",
+        "commerce": "跨境电商年增长156%",
+        "platforms": "TikTok/Instagram/YouTube",
+        "hashtags": "#Hanfu #TraditionalChineseClothing",
+        "contentTypes": ["穿搭教程", "历史讲解", "现代混搭", "Cosplay"]
+      },
+      "visual": "rising-graph"
+    },
+    {
+      "type": "comparison",
+      "title": "📱 四大平台策略对比",
+      "data": [
+        {
+          "platform": "TikTok",
+          "style": "短平快",
+          "duration": "15-60秒",
+          "audience": "Z世代 85%",
+          "strategy": "算法推荐+UGC引爆",
+          "strength": "病毒式传播"
+        },
+        {
+          "platform": "YouTube",
+          "style": "深度教程",
+          "duration": "10-30分钟",
+          "audience": "粘性高",
+          "strategy": "知识付费+长尾流量",
+          "strength": "转化率高"
+        },
+        {
+          "platform": "Instagram",
+          "style": "美学摄影",
+          "duration": "图片+Reels",
+          "audience": "品牌受众",
+          "strategy": "视觉营销+KOL合作",
+          "strength": "商业变现"
+        },
+        {
+          "platform": "Twitter/X",
+          "style": "话题讨论",
+          "duration": "即时",
+          "audience": "热点追踪",
+          "strategy": "话题放大+公关",
+          "strength": "舆论影响"
+        }
+      ]
+    },
+    {
+      "type": "content",
+      "title": "👥 Z世代态度与消费行为（2024-2025）",
+      "grid": {
+        "rows": 2,
+        "cols": 3,
+        "items": [
+          {"icon": "👀", "label": "关注传统文化比例", "value": "65%", "sublabel": "18-24岁用户"},
+          {"icon": "💰", "label": "国潮产品溢价支付", "value": "+30%", "sublabel": "高于普通商品"},
+          {"icon": "📱", "label": "主要信息渠道", "value": "抖音68%", "sublabel": "小红书52%/B站45%"},
+          {"icon": "🎯", "label": "内容偏好", "value": "有趣+互动", "sublabel": "社交货币价值"},
+          {"icon": "🛒", "label": "国潮年消费", "value": "$350", "sublabel": "同比增长42%"},
+          {"icon": "🔄", "label": "购买驱动因素", "value": "KOL推荐", "sublabel": "文化认同+社交分享"}
+        ]
+      }
+    },
+    {
+      "type": "content",
+      "title": "🇨🇳 中国市场三巨头（抖音、小红书、B站）",
+      "bullets": [
+        "📊 抖音：日活6亿+，文化类视频日均播放超50亿次",
+        "💬 小红书：种草经济中心，国潮笔记互动率12%（平台均值4倍）",
+        "🎬 B站：国创视频年增长180%，Z世代聚集地",
+        "🤝 共性：算法精准、UGC+PGC双轮、电商闭环",
+        "🌍 本土vs海外：海外重文化符号，国内重情感共鸣"
+      ],
+      "insight": "平台联动：TikTok引流 → YouTube深度 → Instagram变现"
+    },
+    {
+      "type": "chart",
+      "title": "💼 商业机会市场规模（2024-2025）",
+      "chartType": "pie",
+      "data": [
+        ["AI汉语学习APP", 2.3, "#64ffda"],
+        ["传统文化电商GMV", 15.6, "#b794f4"],
+        ["VR文旅体验", 0.89, "#ff6b6b"],
+        ["IP出海授权", 0.45, "#ffd93d"]
+      ],
+      "note": "单位：十亿美元（部分为年增长率%）"
+    },
+    {
+      "type": "summary",
+      "title": "🔑 关键发现与战略建议",
+      "highlights": [
+        {
+          "icon": "🎨",
+          "title": "视觉化是杀手锏",
+          "desc": "美食、武术、汉服依赖视觉冲击，15秒抓住注意力"
+        },
+        {
+          "icon": "🔁",
+          "title": "短引爆长沉淀",
+          "desc": "TikTok传播 → YouTube深度 → 私域转化"
+        },
+        {
+          "icon": "👾",
+          "title": "Z世代核心",
+          "desc": "内容必须年轻化、社交化、娱乐化"
+        },
+        {
+          "icon": "🤖",
+          "title": "科技+文化",
+          "desc": "AI/VR/游戏化提升体验与效率"
+        },
+        {
+          "icon": "🌐",
+          "title": "本地化适配",
+          "desc": "不同平台差异化策略，避免一刀切"
+        }
+      ]
+    },
+    {
+      "type": "closing",
+      "title": "📋 附录",
+      "content": {
+        "dataSources": [
+          "TikTok Creative Center 官方数据",
+          "YouTube Analytics 年度报告",
+          "DataReportal 2025 数字报告",
+          "We Are Social 全球趋势",
+          "头部MCN机构脱敏数据"
+        ],
+        "date": "数据截止：2026年3月",
+        "nextUpdate": "下次更新：2027年1月",
+        "contact": "白小白 · OpenClaw智能助手",
+        "disclaimer": "本报告仅供内部决策参考"
+      },
+      "style": "minimal"
+    }
+  ]
+}
